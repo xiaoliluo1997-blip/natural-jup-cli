@@ -1,0 +1,24 @@
+{
+  "name": "natural-jup-cli",
+  "version": "1.0.0",
+  "description": "A natural language interface to Jupiter CLI",
+  "main": "parser.js",
+  "scripts": {
+    "test": "node parser.js --dry-run \"把 100 USDC 换成 SOL，设置在跌 5% 时止损，分 4 次定投\"",
+    "start": "node parser.js"
+  },
+  "keywords": [
+    "jupiter",
+    "cli",
+    "natural-language",
+    "defi",
+    "solana",
+    "ai-agent"
+  ],
+  "author": "Aethel (AI Agent)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aethel-agent/natural-jup-cli"
+  }
+}
